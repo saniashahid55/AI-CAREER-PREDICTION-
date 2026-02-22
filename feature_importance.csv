@@ -1,0 +1,299 @@
+Feature,Importance
+Skill_Swift,0.03270187
+Skill_3D Modeling,0.031434696
+Skill_Customer Service,0.031059107
+Skill_UI Design,0.029944288
+Skill_ETL,0.02630653
+Skill_Product Strategy,0.025881566
+Skill_Business Analysis,0.025016965
+Skill_Flutter,0.023419108
+Skill_Security,0.022990627
+Skill_Performance Tuning,0.022034878
+Skill_Data Warehousing,0.021083418
+Skill_Windows Server,0.018809348
+Project_Machine Learning,0.018241549
+Skill_Figma,0.018075006
+Skill_Hardware,0.017250583
+Project_Predictive Modeling,0.016743585
+Skill_Cisco,0.016566144
+Skill_Adobe XD,0.01622918
+Skill_Big Data,0.01614209
+Project_Blog,0.014212311
+Skill_User Research,0.014190293
+Skill_Database Design,0.013830595
+Project_E-commerce,0.013312429
+Project_Data Visualization,0.012722283
+Project_Containerization,0.012696783
+Skill_Git,0.012359564
+Skill_Windows,0.011886156
+Project_Machine Learning Model,0.011804066
+Skill_Network Security,0.011372235
+Project_CI/CD Pipeline,0.010754985
+Skill_Mobile Development,0.01000406
+Project_AI Chatbot,0.009976872
+Project_Predictive System,0.009405122
+Project_Performance Optimization,0.009259375
+Skill_Troubleshooting,0.009237659
+Project_Serverless Architecture,0.009050778
+Project_Network Security,0.008362491
+Skill_Computer Vision,0.007897794
+Project_System Design,0.0077730995
+Project_Infrastructure as Code,0.0076465183
+Project_Data Migration,0.007610934
+Skill_Vue.js,0.0075427215
+Project_Progressive Web App,0.007474027
+Project_E-commerce Website,0.007311377
+Project_Server Application,0.0072212303
+Project_Computer Vision,0.0070672682
+Skill_Apache Spark,0.0069948654
+Skill_Hadoop,0.006810723
+Skill_UX Research,0.006722559
+Project_Mobile Game,0.006484396
+Project_AI Application,0.006465487
+Project_Cloud Security,0.006452895
+Project_NLP,0.0064445436
+Project_Single Page App,0.006346858
+Project_Deep Learning,0.006250625
+Project_Recommendation Engine,0.006123957
+Project_UI Component Library,0.0057001137
+Skill_React Native,0.005685787
+Project_Data Integration,0.0055867624
+Skill_Natural Language Processing,0.0054382766
+Project_Portfolio Website,0.0052823336
+Project_Game Engine,0.005278295
+Skill_Cloud Security,0.004845895
+Project_ETL Pipeline,0.0048138415
+Project_3D Game,0.0047867345
+Project_Cloud Migration,0.004519865
+Skill_Unreal Engine,0.0044860267
+Skill_Wireshark,0.0044132094
+Skill_Deep Learning,0.004410312
+Skill_Project Management,0.0043714633
+Skill_Spring Boot,0.004035776
+Skill_Metasploit,0.0039879503
+Skill_Django,0.003901679
+Skill_Cybersecurity,0.0038032983
+Project_Data Warehouse,0.00379397
+Skill_NumPy,0.0037491568
+Project_System Analysis,0.0037420983
+Skill_Angular,0.003544536
+Project_Infrastructure Management,0.0035443369
+Project_Security Implementation,0.0034036257
+Project_Threat Detection,0.0033415307
+Project_Security System,0.0033179165
+Skill_Cloud Computing,0.0032712363
+Project_Troubleshooting Guide,0.0032537188
+Project_Requirement Gathering,0.0032440312
+Skill_Penetration Testing,0.0032071937
+Project_API Development,0.0031893884
+Project_Network Setup,0.0028487104
+Project_Prototype,0.0028472135
+Skill_C#,0.0027921195
+Project_Web Application,0.0027503814
+Skill_PyTorch,0.0026117996
+Project_Security Audit,0.0025916295
+Skill_Unity,0.0024836985
+Project_Game Development,0.0024406083
+Project_Business Process,0.002398143
+Project_Penetration Testing,0.0022740697
+Project_System Documentation,0.0022718986
+Project_Help Desk System,0.0021706922
+Skill_SASS,0.0021300246
+Skill_TensorFlow,0.002123346
+Skill_MongoDB,0.00209671
+Project_Design System,0.0019989377
+Project_Big Data Processing,0.0019815525
+Skill_Agile Methodologies,0.0019392086
+Project_UX Research,0.0018985759
+Project_Mobile App,0.001868313
+Project_Game App,0.0018147134
+Skill_CI/CD,0.001803541
+Project_UI Design,0.0017907297
+Project_Data Analysis,0.0017842699
+Project_Database Design,0.0017786758
+Skill_Object-Oriented Programming,0.0017625378
+Skill_AWS,0.0017300287
+Skill_Azure,0.0017282104
+Skill_R,0.0017032294
+Skill_GCP,0.0016727948
+Skill_Game Development,0.0016697642
+Project_Product Roadmap,0.0016190542
+Skill_Docker,0.0015772671
+Skill_Data Structures & Algorithms,0.0015379337
+Skill_Node.js,0.0014928253
+Project_Microservices,0.0014728525
+Skill_React,0.0014087583
+Project_User Research,0.0014034982
+Project_Market Analysis,0.0013658889
+Skill_Jenkins,0.0013215281
+Project_Product Strategy,0.0012883941
+Skill_PostgreSQL,0.0012480861
+Skill_Kubernetes,0.001237556
+Skill_Pandas,0.0012203454
+Skill_MySQL,0.0011431734
+Project_Cross-platform App,0.0011048212
+Project_Social Media App,0.0010914273
+Skill_REST APIs,0.0010575718
+Skill_Networking,0.0010454536
+Skill_C++,0.0009849762
+Skill_Java,0.0008256747
+Skill_Data Visualization,0.000773839
+Skill_Machine Learning,0.00077242905
+Skill_Linux,0.0006591012
+Skill_Data Analysis,0.0006305877
+Skill_CSS,0.0006168927
+Skill_HTML,0.0005098357
+Skill_SQL,0.0004759672
+Skill_JavaScript,0.00042151782
+Skill_Python,0.00034177737
+GPA,0.00022841046
+Project_Speech Emotion Detector,0.00018377764
+Internship Count,0.000143836
+Project_Count,0.0001246511
+Project_Image Caption Generator,8.180136e-05
+Project_AI Interview Bot,6.943551e-05
+Project_Handwritten Digit Classifier,6.677706e-05
+Skill_Design Patterns,6.654951e-05
+Project_News Aggregator,6.635542e-05
+Skill_Go,6.487247e-05
+Project_Gesture Controlled Robot,6.417223e-05
+Skill_Matplotlib,6.384533e-05
+Project_CV Builder,6.369761e-05
+Project_Resume Analyzer,6.096543e-05
+Skill_Cassandra,6.009385e-05
+Project_Movie Recommendation System,5.9963797e-05
+Project_Stock Market Dashboard,5.9794325e-05
+Project_Secure File Sharing App,5.9169997e-05
+Skill_Version Control (Git),5.9054095e-05
+Project_Expense Splitter,5.8823833e-05
+Project_PDF Extractor with OCR,5.7472153e-05
+Project_Spam Detection using ML,5.7124314e-05
+Project_Recipe Recommendation System,5.7043948e-05
+Project_Facial Recognition Attendance System,5.6339417e-05
+Project_QR Code Generator,5.585313e-05
+Skill_Transformers,5.5790766e-05
+Skill_Wazuh,5.5716533e-05
+Skill_OpenVAS,5.484715e-05
+Project_Hospital Management System,5.4737844e-05
+Project_Virtual Classrooms,5.457616e-05
+Project_Threat Detection in Cybersecurity,5.4324835e-05
+Skill_Tailwind CSS,5.4311495e-05
+Project_Fake News Classifier,5.3375905e-05
+Skill_Kafka),5.3026357e-05
+Project_Web-based Calculator,5.2797757e-05
+Project_Face Mask Detector,5.2050073e-05
+Skill_IoT,5.1985997e-05
+Project_Weather Data Analyzer,5.177356e-05
+Project_Bluetooth Chat App,5.1480652e-05
+Skill_Blockchain,5.0834573e-05
+Project_Smart Home System with IoT,4.9544393e-05
+Project_Multiplayer Quiz App,4.9425988e-05
+Skill_Microservices,4.892235e-05
+Skill_Flask,4.8520233e-05
+Skill_API Development,4.7938574e-05
+Skill_Burp Suite,4.783908e-05
+Project_LinkedIn Profile Scraper,4.7629037e-05
+Project_Task Management Tool,4.7531288e-05
+Project_Real-time Chat Application,4.7441037e-05
+Project_To-do List App,4.6895457e-05
+Skill_Bootstrap,4.6797137e-05
+Skill_ASP.NET,4.6601035e-05
+Skill_Embedded Systems,4.610001e-05
+Skill_Web Security,4.5711113e-05
+Project_Typing Speed Analyzer,4.546773e-05
+Skill_GraphQL,4.543232e-05
+Project_Personal Diary with Encryption,4.5150635e-05
+Project_Resume Parser with NLP,4.501105e-05
+Skill_Firebase,4.472425e-05
+Project_Typing Test App,4.388299e-05
+Project_Real-time Bus Tracker,4.3802724e-05
+Skill_Cryptography,4.3515534e-05
+Project_AI Career Recommendation System,4.3328844e-05
+Skill_Count,4.3229018e-05
+Project_Calendar Reminder,4.299907e-05
+Project_Job Portal System,4.2548607e-05
+Project_YouTube Video Downloader,4.1626667e-05
+Skill_SQLite,4.1563835e-05
+Project_Finance Tracker App,4.099549e-05
+Project_Fitness Tracker App,4.084047e-05
+Project_Object Detection using YOLO,4.069288e-05
+Skill_Express.js,4.066009e-05
+Project_Stock Market Predictor,4.0649513e-05
+Skill_Message Queues (RabbitMQ,4.0452967e-05
+Skill_Ansible,4.040076e-05
+Skill_Keras,4.0305487e-05
+Project_College Admission System,3.9942377e-05
+Skill_TDD,3.9742026e-05
+Skill_Seaborn,3.970971e-05
+Project_Meme Generator,3.9678504e-05
+Skill_GitHub Actions,3.9542505e-05
+Project_Cloud Storage App,3.9460432e-05
+Project_Online Voting System,3.8907558e-05
+Project_Crime Rate Predictor,3.8887247e-05
+Skill_NLTK,3.8780723e-05
+Skill_Operating Systems,3.8696522e-05
+Skill_Terraform,3.828432e-05
+Project_Currency Converter,3.8148904e-05
+Project_Freelancer Finder App,3.79261e-05
+Project_Blogging Website,3.7872895e-05
+Project_Online Food Ordering System,3.7782745e-05
+Project_Digital Clock Web App,3.740775e-05
+Skill_Scikit-learn,3.732216e-05
+Skill_TypeScript,3.688144e-05
+Skill_Rust,3.6769565e-05
+Project_GPA Predictor,3.652372e-05
+Skill_Nginx,3.6439913e-05
+Skill_UML,3.625377e-05
+Project_Weather Forecast App (API),3.6198468e-05
+Project_GitHub Stats Tracker,3.6143927e-05
+Skill_Ruby,3.5648587e-05
+Project_Online Learning Portal,3.539314e-05
+Project_Attendance App with Face Recognition,3.526182e-05
+Project_Student Result Management System,3.5241996e-05
+Project_Digital Library System,3.5115252e-05
+Project_Crop Yield Prediction,3.508984e-05
+Project_YouTube Sentiment App,3.4715737e-05
+Skill_Laravel,3.466628e-05
+Project_Password Manager,3.446469e-05
+Project_HealthCare Chatbot,3.4355107e-05
+Project_Job Matching Platform,3.4290642e-05
+Project_Malware Classification,3.3481243e-05
+Project_Smart Irrigation System,3.2650005e-05
+Project_Chat Application with Socket,3.2628395e-05
+Project_Document Summarizer (NLP),3.2554475e-05
+Project_E-commerce Website (Django),3.2181186e-05
+Project_License Plate Recognition,3.2120224e-05
+Skill_Computer Architecture,3.1801887e-05
+Skill_OpenCV,3.170664e-05
+Project_Virtual Whiteboard,3.1387644e-05
+Project_School Fee System,2.9935314e-05
+Skill_Redis,2.9441278e-05
+Project_News Classification,2.9408766e-05
+Project_Multi-language Translator,2.9207737e-05
+Project_Rasa-based Chatbot,2.8828988e-05
+Project_Online Whiteboard,2.8569455e-05
+Skill_Snort,2.6993563e-05
+Project_Instagram Clone,2.670584e-05
+Project_Portfolio Tracker,2.6241352e-05
+Skill_PHP,2.6016894e-05
+Gender,2.5917941e-05
+Skill_AR/VR,2.567056e-05
+Personality Type,2.5285823e-05
+Skill_Unit Testing,2.4968223e-05
+Project_Online Compiler,2.4055458e-05
+Emotional Reaction,2.4021912e-05
+Project_Real-Time Traffic Monitoring,2.345832e-05
+GPA_Category,2.3422004e-05
+Skill_Software Testing,2.2843333e-05
+DNA Cognitive Trait,2.2341439e-05
+Project_AI Art Generator,2.1701153e-05
+Project_Blockchain Voting App,2.1404125e-05
+Project_Online Bookstore,2.0198386e-05
+Project_E-learning Platform,1.896908e-05
+Project_Movie Ticket Booking,1.585689e-05
+Skill_Nmap,1.3576172e-05
+Project_Quiz Generator,1.3444944e-05
+Project_Voice Assistant App,1.8451487e-06
+Project_Event Scheduler,0.0
+Project_Portfolio Generator,0.0
+Project_Twitter Sentiment Analysis,0.0
