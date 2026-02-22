@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  color: #f9fafb;
+  background: radial-gradient(circle at 20% 20%, #111827, #0f172a 60%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* High contrast text on dark backgrounds - DEFAULT */
+body, #root {
+  color: #f9fafb !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff !important;
+}
+
+p, span, div, li, td, th {
+  color: #e5e7eb !important;
+}
+
+/* Cards - white text on dark semi-transparent background */
+.card {
+  background: rgba(255, 255, 255, 0.05) !important;
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff !important;
+}
+
+.card * {
+  color: #ffffff !important;
+}
+
+.card h1, .card h2, .card h3, .card h4, .card h5, .card h6 {
+  color: #ffffff !important;
+}
+
+.card p, .card span:not([class*="text-"]), .card div:not([class*="text-"]) {
+  color: #e5e7eb !important;
+}
+
+/* Glass cards - white text */
+.glass-card {
+  color: #ffffff !important;
+}
+
+.glass-card * {
+  color: #ffffff !important;
+}
+
+/* Light backgrounds ONLY - dark text */
+.bg-white, .bg-gray-50, .bg-gray-100 {
+  color: #111827 !important;
+}
+
+.bg-white *, .bg-gray-50 *, .bg-gray-100 * {
+  color: #111827 !important;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  color: #93c5fd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+a:hover {
+  color: #60a5fa;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: #4f46e5;
+  color: white;
+}
+
+/* Smooth fade-in for page transitions */
+.fade-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.fade-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
